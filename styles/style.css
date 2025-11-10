@@ -1,0 +1,1109 @@
+/* Start Main Screen */
+.main-screen {
+    padding: 1rem 1rem 2rem;
+    background-color: #F7F8F9;
+}
+
+.main-style-div {
+    background-color: #FFFFFF;
+    border-radius: var(--sm-card-borderR);
+    border: var(--sm-card-border);
+    backdrop-filter: var(--sm-card-backdropF);
+    box-shadow: var(--sm-card-boxS);
+    padding: 1rem;
+}
+
+/* End Main Screen */
+/* --------------- */
+/* Start Sidebar */
+.sidebar {
+    display: none;
+    border-left: 1px solid #e5e7eb;
+    border-right: none;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 64px;
+    padding: 12px;
+    background-color: #FEFEFE;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    scroll-behavior: smooth;
+    scrollbar-color: #9ca3af4d transparent;
+}
+
+.sidebar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3E3BE1;
+    box-shadow: 0 10px 15px 3px #3080ff33;
+    width: 29px;
+    height: 40px;
+    border-radius: 16px;
+}
+
+.sidebar-logo-contnet h1,
+.sidebar-logo-contnet p {
+    display: none;
+}
+
+.sidebar-logo img {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.navbar-links {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 8px;
+}
+
+.navbar-link-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 29px;
+    height: 42px;
+    padding: 12px 8px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.navbar-home {
+    border: 1px solid #dbeafe;
+    background-color: #eff6ff;
+}
+
+.navbar-link-container img {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.navbar-text {
+    display: none;
+}
+
+.navbar-hov {
+    transition: all 0.2s;
+}
+
+.navbar-hov:hover {
+    background-color: #fbf9fa;
+}
+
+.quick-action-headline {
+    display: none;
+}
+
+/* .quick-action {
+    display: flex;
+    justify-content: flex-start;
+} */
+
+.quick-action-flex {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.quick-action-btns {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 12px;
+    justify-content: stretch;
+    align-items: center;
+    background-color: #FFFFFF;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: all 0.2s;
+}
+
+.quick-action-btns:hover {
+    background: #00000005;
+    transform: translate(2px);
+}
+
+.quick-action-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.quick-action button img {
+    width: 16px;
+    height: 16px;
+}
+
+/* End Sidebar */
+/* ---------------------- */
+/* Start App Header Card */
+.app-header-card {
+    background-image: radial-gradient(white, #F4F8FD);
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: var(--sm-card-borderR);
+    border: var(--sm-card-border);
+    backdrop-filter: var(--sm-card-backdropF);
+    box-shadow: var(--sm-card-boxS);
+    margin-bottom: 1.5rem;
+}
+
+.header-card-head {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.header-card-head>div:nth-child(1) {
+    width: 48px;
+    height: 48px;
+    background-color: #3E3BE1;
+    box-shadow: 0 10px 15px 3px #3080ff33;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--sm-card-borderR);
+}
+
+.header-card-head div img {
+    width: 20px;
+    height: 20px;
+}
+
+.header-card-head>div:nth-child(2) h1 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+}
+
+.header-card-head>div:nth-child(2) p {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 600;
+    color: #4a5565;
+}
+
+.header-card-mid {
+    display: flex;
+    flex-flow: row-reverse nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-avatar {
+    width: 58px;
+    height: 50px;
+    border-radius: 0.75rem;
+    border: 1px solid #ebe6e7;
+    background-color: #FFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-avatar:hover {
+    box-shadow: 0 1px 3px 0 #0000001a;
+}
+
+.user-avatar-name {
+    display: none;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 600;
+}
+
+.user-avatar-accname {
+    display: none;
+    color: #6a7282;
+}
+
+.user-avatar img {
+    width: 32px;
+    height: 32px;
+    border-radius: 0.75rem;
+}
+
+.header-card-mid-btns-container {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 0.25rem;
+}
+
+.search-btn,
+.bell-btn {
+    background-color: #fbf9fa;
+    border: 1px solid #ebe6e7;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px 0 #0000001a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 2rem;
+    height: 2rem;
+    transition: all 0.2s;
+}
+
+.bell-btn {
+    position: relative;
+}
+
+.bell-btn span {
+    background-color: red;
+    color: white;
+    width: 12px;
+    height: 12px;
+    font-size: 0.75rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: -4px;
+    right: -4px;
+}
+
+.search-btn img,
+.bell-btn img {
+    width: 15px;
+    height: 15px;
+}
+
+.header-card-bot {
+    padding: 6px 12px;
+    border: 1px solid #dcfce7;
+    border-radius: 8px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.75rem;
+    color: #00c951;
+    background-image: radial-gradient(#F0FDF4, #F0FDF4);
+}
+
+.header-card-bot-green-circle {
+    width: 8px;
+    height: 8px;
+    background-color: #00c951;
+    border-radius: 3.40282e38px;
+}
+
+.search-btn:hover,
+.bell-btn:hover {
+    background-color: #f6f3f4;
+}
+
+/* End App Header Card */
+/* -------------------- */
+/* Start Summary Cards */
+.app-summary-cards {
+    display: grid;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-card {
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: var(--sm-card-borderR);
+    border: var(--sm-card-border);
+    backdrop-filter: var(--sm-card-backdropF);
+    box-shadow: var(--sm-card-boxS);
+}
+
+.summary-card p:nth-child(1) {
+    margin: 0px 0px 0.5rem;
+    color: #6a7282;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 600;
+}
+
+.summary-card p:nth-child(2) {
+    color: #101828;
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    font-weight: 700;
+}
+
+.summary-card div img {
+    width: 15px;
+    height: 15px;
+    vertical-align: middle;
+}
+
+.summary-card:nth-child(1) div img,
+.summary-card:nth-child(2) div img {
+    transform: rotateX(180deg);
+}
+
+.summary-card:nth-child(3) div img {
+    filter: invert(100%);
+}
+
+.summary-card div span {
+    color: #00a63e;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 600;
+}
+
+.summary-card:nth-child(3) div span {
+    color: #e7000b;
+}
+
+/* End Summary Cards */
+/* ------------------ */
+/* Start Dashboard */
+.app-dashboard {
+    display: grid;
+    grid-template-areas:
+        "."
+        "."
+        "."
+        "."
+        "."
+        "."
+        "."
+    ;
+    gap: 20px;
+}
+
+/* End Dashboard */
+/* --------------------- */
+/* Start Notification Cards */
+.app-noti-cards {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-areas:
+        "."
+    ;
+
+    h3 {
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.5;
+    }
+}
+
+.noti-card {
+    background-color: #EFF6FF;
+    padding: 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    border-radius: 8px;
+}
+
+.noti-card-1 {
+    border-left: 4px #2b7fff solid;
+}
+
+.noti-card-2 {
+    border-left: 4px #07CA55 solid;
+}
+
+/* Div of Photo */
+.noti-card-photo {
+    grid-area: NCG1;
+    background-color: #DBEAFE;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.noti-card-photo img {
+    width: 15px;
+    height: 15px;
+    vertical-align: middle;
+}
+
+
+.noti-card-1 .noti-card-content>div {
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    margin: 0px 0px 4px;
+}
+
+.noti-card-1 .noti-card-content>div h4 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 700;
+}
+
+.noti-card-1 .noti-card-content>div span {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+    color: #155dfc;
+}
+
+/* ----------------------------- */
+
+.noti-card-2 .noti-card-content>div {
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    margin: 0px 0px 4px;
+}
+
+.noti-card-2 .noti-card-content>div h4 {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 700;
+}
+
+.noti-card-2 .noti-card-content>div span {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+    color: #00C951;
+}
+
+.noti-card-content {
+    flex: 1 1 0%;
+
+    p {
+        font-size: 0.75rem;
+        line-height: 1rem;
+        font-weight: 600;
+        color: #4a5565;
+        margin: 0px 0px 8px;
+    }
+
+    span {
+        font-size: 0.75rem;
+        line-height: 1rem;
+        font-weight: 600;
+        color: #6a7282;
+    }
+}
+
+.app-noti-cards-btn {
+    border-top: 1px solid #f6f3f4;
+    padding: 16px 0px 0px 0px;
+    text-align: center;
+}
+
+.app-noti-cards-btn button {
+    color: #155dfc;
+    background-color: transparent;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    cursor: pointer;
+    width: 100%;
+    transition: all;
+}
+
+.app-noti-cards-btn:hover {
+    color: #1447e6;
+}
+
+/* End Notification Cards */
+/* ----------------------- */
+.app-header {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 0px 16px;
+}
+
+.app-header h3 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+}
+
+.app-header span {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+    color: #101828;
+}
+
+/* Start History Trans */
+.app-history-trans {
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+}
+
+/* Table */
+.app-history-trans-table table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+}
+
+.app-history-trans-table table tr {
+    border-bottom: 1px solid #F9FAFB;
+}
+
+.app-history-trans-table table td {
+    padding: 8px 4px;
+}
+
+.app-history-trans-table table thead tr th {
+    text-align: right;
+    padding: 12px 8px;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 600;
+    color: #364153;
+}
+
+.t-trans-logo {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.t-trans-logo>div {
+    width: 40px;
+    height: 40px;
+}
+
+.t-trans-logo img {
+    width: 100%;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.t-trans-logo-imagecont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.t-trans-logo-imagecont img {
+    width: 15px;
+    height: 15px;
+}
+
+.t-trans-content {
+    white-space: nowrap;
+}
+
+.br-bill {
+    display: flex;
+    border-radius: 3.40282e38px;
+    padding: 2px 10px;
+    width: fit-content;
+}
+
+.icn {
+    height: 14px;
+    width: 14px;
+    vertical-align: middle;
+    margin: 0px 0px 0px 4px;
+}
+
+/* End History Trans */
+/* ----------------- */
+/* Start Monthly Invoices */
+
+.app-month-inv-content {
+    text-align: center;
+    margin: 0px 0px 16px;
+}
+
+.app-month-inv-content p:nth-child(1) {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    font-weight: 700;
+}
+
+.app-month-inv-content p:nth-child(2) {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 600;
+    color: #6a7282;
+}
+
+.app-month-inv-cards {
+    display: grid;
+    grid-template-areas:
+        "CC2 CC1"
+        "CC4 CC3"
+    ;
+    gap: 12px;
+}
+
+.card-1 {
+    grid-area: CC1;
+}
+
+.card-2 {
+    grid-area: CC2;
+}
+
+.card-3 {
+    grid-area: CC3;
+}
+
+.card-4 {
+    grid-area: CC4;
+}
+
+.card {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    background-color: #fbf9fa;
+    border: 1px solid #f6f3f4;
+    border-radius: 12px;
+}
+
+.card>div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    margin: 0px 0px 8px;
+}
+
+.card img {
+    width: 15px;
+    height: 15px;
+}
+
+.card :nth-child(2),
+.card :nth-child(4) {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 600;
+    color: #6a7282;
+}
+
+.card :nth-child(3) {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+}
+
+/* End Monthly Invoices */
+/* -------------------- */
+/* Start Budget */
+.budget-summ {
+    background-color: #EEF2FF;
+    margin: 0px 0px 24px;
+}
+
+.budget-summ-header {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+
+.budget-summ-bar {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    margin: 12px 0px 0px;
+}
+
+.parent-progressbar {
+    position: relative;
+    background-color: #ebe6e7;
+    border-radius: 3.40282e38px;
+    width: 100%;
+    height: 8px;
+    margin: 4px 0px 0px;
+}
+
+.child-progressbar-82 {
+    position: absolute;
+    background-color: #615fff;
+    border-radius: 3.40282e38px;
+    width: 0%;
+    height: 8px;
+    animation-name: Progressbar-82;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+.child-progressbar-50 {
+    position: absolute;
+    background-color: #ff6900;
+    border-radius: 3.40282e38px;
+    width: 0%;
+    height: 8px;
+    animation-name: Progressbar-50;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+.child-progressbar-100 {
+    position: absolute;
+    background-color: #fb2c36;
+    border-radius: 3.40282e38px;
+    width: 0%;
+    height: 8px;
+    animation-name: Progressbar-100;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+.child-progressbar-20 {
+    position: absolute;
+    background-color: #f6339a;
+    border-radius: 3.40282e38px;
+    width: 0%;
+    height: 8px;
+    animation-name: Progressbar-20;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+.child-progressbar-14 {
+    position: absolute;
+    background-color: #00c951;
+    border-radius: 3.40282e38px;
+    width: 0%;
+    height: 8px;
+    animation-name: Progressbar-14;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+}
+
+.budget-summ-cards {
+    transition: all 0.2s;
+}
+
+.budget-summ-cards:hover {
+    background-color: #f3f4f6cc;
+    border-color: #d1d5dbe6;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px #0000001a, 0 2px 4px -1px #0000000f;
+}
+
+.budget-summ-cards-logo {
+    display: flex;
+    justify-content: start;
+    gap: 12px;
+}
+
+.budget-summ-cards-img-container {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.budget-summ-cards img {
+    width: 20px;
+    height: 20px;
+}
+
+.budget-summary-cards-container {
+    display: grid;
+    grid-template-areas:
+        "."
+        "."
+        "."
+        "."
+    ;
+    gap: 16px;
+}
+
+/* End Budget */
+/* ------------ */
+/* Start Expenses */
+.app-expenses-chart {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.app-expenses-chart-data {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    gap: 1rem;
+    margin: 0px 0px 16px;
+}
+
+.app-expenses-chart-data div {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.green-square {
+    border-radius: 2px;
+    width: 12px;
+    height: 12px;
+    background-color: #10b981;
+}
+
+.red-square {
+    border-radius: 2px;
+    width: 12px;
+    height: 12px;
+    background-color: #ef4444;
+}
+
+
+.chart-grouped {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+
+}
+
+.chart-1 {
+    display: flex;
+    flex: 1;
+    flex-flow: column-reverse nowrap;
+}
+
+.chart-1-col {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-around;
+    gap: 2px;
+}
+
+.chart-1-col :nth-child(1) {
+    width: 40%;
+    height: 100px;
+    border-radius: 3px 3px 0 0;
+    background-color: #10b981;
+    align-self: flex-end;
+    transition: all 0.2s;
+}
+
+.chart-1-col :nth-child(1):hover {
+    background-color: #40C79A;
+}
+
+.chart-1-col :nth-child(2) {
+    width: 40%;
+    height: 50px;
+    border-radius: 3px 3px 0 0;
+    background-color: #ef4444;
+    align-self: flex-end;
+    transition: all 0.2s;
+}
+
+.chart-1-col :nth-child(2):hover {
+    background-color: #F26969;
+}
+
+/* End Expenses */
+/* ------------ */
+/* Start Account Summary */
+.app-acc-summary-cards {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 16px;
+}
+
+.acc-summ-cards img {
+    width: 20px;
+    height: 20px;
+}
+
+/* End Account Summary */
+/* ------------------ */
+/* Start Payment Methods */
+.app-payment-meth {
+    padding: 24px;
+}
+
+.payment-meth-cards {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 16px;
+}
+
+.app-payment-meth-creditcard {
+    perspective: 1200px;
+}
+
+.card-inner {
+    width: 100%;
+    transform-style: preserve-3d;
+    transition: transform .7s cubic-bezier(.2, .9, .3, 1);
+    position: relative;
+}
+
+.card-inner:hover .creditcard-front {
+    transform: rotateY(180deg);
+}
+
+.card-inner:hover .creditcard-back {
+    transform: rotateY(0deg);
+}
+
+/* Credit Card */
+.creditcard-front {
+    background-color: #372aac;
+    width: 100%;
+    border-radius: 8px;
+    position: relative;
+    padding: 28px;
+    backface-visibility: hidden;
+    overflow: hidden;
+    transform: translateZ(0);
+}
+
+.creditcard-badge {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    padding: 6px 10px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+    color: #FFFFFF;
+}
+
+.creditcard-header {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 0px 32px;
+}
+
+.creditcard-header-outer {
+    width: 48px;
+    height: 32px;
+    border-radius: 6px;
+    background-color: #ffffff33;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.creditcard-header-inner {
+    width: 24px;
+    height: 16px;
+    border-radius: 4px;
+    background-color: #ffffff66;
+}
+
+.creditcard-header-imgcontainer img {
+    width: 35px;
+    height: 35px;
+}
+
+.creditcard-body {
+    margin: 0px 0px 16px;
+}
+
+.creditcard-body p {
+    margin: 0px 0px 8px;
+}
+
+.creditcard-body-text {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+
+/* Credit Card Back */
+.creditcard-back {
+    color: #fff;
+    background: linear-gradient(120deg, #051026, #0b1220 45%, #0f1724);
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 1rem;
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    border-radius: .75rem;
+    overflow: hidden;
+}
+
+.creditcard-back-stipe {
+    background: linear-gradient(90deg, #000, #111 40%, #2b2b2b);
+    border-radius: 3px;
+    height: 52px;
+    margin-top: 6px;
+    box-shadow: inset 0 6px 14px #ffffff05;
+}
+
+.creditcard-back-sign {
+    color: #111827;
+    background: linear-gradient(90deg, #f8fafc, #eef2f6);
+    border-radius: 4px;
+    align-items: center;
+    height: 36px;
+    margin-top: 10px;
+    padding: 6px 8px;
+    font-weight: 700;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.creditcard-back-sign-line {
+    background-image: linear-gradient(90deg, #0000000f, #0000002e, #0000000f);
+    border-radius: 2px;
+    width: 86%;
+    height: 12px;
+    transform: skew(-10deg);
+}
+
+.creditcard-back-ccv {
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    display: flex;
+}
+
+.creditcard-back-cvv-num {
+    color: #111827;
+    letter-spacing: 1px;
+    text-align: center;
+    background: #fff;
+    border-radius: 6px;
+    min-width: 48px;
+    padding: 8px 12px;
+    font-weight: 700;
+}
+
+/* Debit Card */
+/* Paypal Card */
+/* End Payment Methods */

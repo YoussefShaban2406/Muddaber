@@ -1,0 +1,198 @@
+/* Initialization */
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    border: none;
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+body{
+background-color: #F7F8F9;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+svg {
+    height: 12px;
+    vertical-align: middle;
+}
+
+/* Main Variables */
+:root {
+    --sm-card-borderR: 1rem;
+    --sm-card-border: 0.063rem solid #f3f4f680;
+    --sm-card-backdropF: blur(0.5rem);
+    --sm-card-boxS: 0 0.063rem 0.188rem 0 #0000001a;
+}
+
+/* Main Used Classes */
+/* Fonts Sizes */
+.fs-1 {
+    font-size: 0.75rem;
+}
+
+.fs-2 {
+    font-size: 0.875rem;
+}
+
+.fs-3 {
+    font-size: 1rem;
+}
+
+.fs-4 {
+    font-size: 1.25rem;
+}
+
+.fs-5 {
+    font-size: 1.5rem;
+}
+
+.fs-6 {
+    font-size: 1.75rem;
+}
+
+.fs-7 {
+    font-size: 1.875rem;
+}
+
+/* Font Weights */
+.fw-100 {
+    font-weight: 100 !important;
+}
+
+.fw-200 {
+    font-weight: 200 !important;
+}
+
+.fw-300 {
+    font-weight: 300 !important;
+}
+
+.fw-400 {
+    font-weight: 400 !important;
+}
+
+.fw-500 {
+    font-weight: 500 !important;
+}
+
+.fw-600 {
+    font-weight: 600 !important;
+}
+
+.fw-700 {
+    font-weight: 700 !important;
+}
+
+.fw-800 {
+    font-weight: 800 !important;
+}
+
+.fw-900 {
+    font-weight: 900 !important;
+}
+
+/* Background Colors */
+.bg-gray100 {
+    background-color: #F9FAFB !important;
+}
+
+.bg-green100 {
+    background-color: #DBFCE7 !important;
+}
+
+.bg-green200 {
+    background-color: #dcfce7 !important;
+}
+
+.bg-red100 {
+    background-color: #FFEDD4 !important;
+}
+
+.bg-red200 {
+    background-color: #FFE2E2 !important;
+}
+
+.bg-rose {
+    background-color: #c70036 !important;
+}
+
+.bg-blue100 {
+    background-color: #DBEAFE !important;
+}
+
+.bg-blue200 {
+    background-color: #CEFAFE !important;
+}
+
+.bg-blue300 {
+    background-color: #193cb8 !important;
+}
+
+.bg-purple100 {
+    background-color: #F3E8FF !important;
+}
+
+.bg-yellow100 {
+    background-color: #fef9c2 !important;
+}
+
+.bg-yellow200 {
+    background-color: #fef3c7 !important;
+}
+
+.bg-pink100 {
+    background-color: #fce7f3 !important;
+}
+
+/* Text Colors */
+.t-white {
+    color: #FFFFFF;
+}
+
+.t-green400 {
+    color: #166534 !important;
+}
+
+.t-green600 {
+    color: #00a63e !important;
+}
+
+.t-green800 {
+    color: #016630 !important;
+}
+
+.t-purple100 {
+    color: #6E11B0 !important;
+}
+
+.t-red800 {
+    color: #9f0712 !important;
+}
+
+.t-yellow100 {
+    color: #894b00 !important;
+}
+
+.t-orange-100 {
+    color: #ff6900 !important;
+}
+
+.t-blue100 {
+    color: #155dfc !important;
+}
+
+.t-blue800 {
+    color: #1c398e !important;
+}
+
+.text-t-gray {
+    color: #6a7282 !important;
+}

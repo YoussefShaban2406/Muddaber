@@ -1,0 +1,292 @@
+/* Media Queries */
+/* Media Queries for sm Screens  */
+@media (min-width: 640px) {
+    .app-header-card {
+        display: grid;
+        grid-template-areas:
+            "H1 H1 H2 . . . . . . . . H3"
+        ;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .header-card-head {
+        grid-area: H1;
+    }
+
+    .header-card-mid {
+        grid-area: H3;
+        gap: 0.5rem;
+    }
+
+    .user-avatar {
+        width: 100%;
+        padding: 8px 12px;
+        display: flex;
+        flex-flow: row-reverse nowrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .user-avatar-name {
+        display: block;
+    }
+
+    .header-card-bot {
+        grid-area: H2;
+        padding: 4px 8px;
+    }
+}
+
+/* Media Queries for md Screens  */
+@media (min-width: 768px) {
+    .main-screen {
+        margin: 0px 64px 0px 0px;
+    }
+
+    .sidebar {
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: flex-start;
+        gap: 32px;
+    }
+
+    /* Header Card */
+    .app-header-card {
+        padding: 24px;
+    }
+
+    .header-card-head>div:nth-child(1) {
+        width: 56px;
+        height: 56px;
+    }
+
+    .header-card-head>div:nth-child(2) h1 {
+        font-size: 2.25rem;
+        line-height: 2.5rem;
+    }
+
+    .header-card-head>div:nth-child(2) p {
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+    }
+
+    .header-card-bot {
+        padding: 6px 12px;
+        border-radius: 8px;
+        gap: 8px;
+        font-size: 0.875rem;
+    }
+
+    .user-avatar {
+        padding: 8px 16px;
+    }
+
+    .user-avatar img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .user-avatar-name {
+        font-size: 0.875rem;
+    }
+
+    .user-avatar-accname {
+        display: block;
+        font-size: 0.75rem;
+    }
+
+    .search-btn,
+    .bell-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+    .search-btn img,
+    .bell-btn img {
+        width: 20px;
+        height: 20px;
+    }
+
+    /* Sumaary Cards */
+    .app-summary-cards {
+        display: grid;
+        grid-template-areas:
+            ". . ."
+        ;
+        gap: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Dashboard */
+    .app-dashboard {
+        display: grid;
+        grid-template-areas:
+            "NC NC EXP"
+            "HT HT HT"
+            "MI MI ACS"
+            "BUD BUD PM"
+        ;
+        gap: 20px;
+    }
+
+    .app-noti-cards {
+        grid-area: NC;
+    }
+
+    .app-history-trans {
+        grid-area: HT;
+        scrollbar-width: none;
+    }
+
+    .app-month-inv {
+        grid-area: MI;
+    }
+
+    .app-budget {
+        grid-area: BUD;
+        height: fit-content;
+    }
+
+    .app-expenses {
+        grid-area: EXP;
+    }
+
+    .app-acc-summary {
+        grid-area: ACS;
+    }
+
+    .app-payment-meth {
+        grid-area: PM;
+    }
+}
+
+/* Media Queries for xl Screens  */
+@media (min-width: 1280px) {
+    .main-screen {
+        padding: 32px;
+        margin: 0px 256px 0px 0px;
+    }
+
+    .sidebar {
+        width: 256px;
+        gap: 32px;
+        padding: 24px;
+    }
+
+    .sidebar-logo-container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .sidebar-logo {
+        width: 56px;
+        height: 56px;
+    }
+
+    .sidebar-logo-contnet {
+        display: flex;
+        flex-flow: column nowrap;
+    }
+
+    .sidebar-logo-contnet h1,
+    .sidebar-logo-contnet p {
+        display: block;
+    }
+
+    .navbar-text {
+        display: block;
+    }
+
+    .navbar-link-container {
+        justify-content: flex-start;
+        width: 100%;
+        padding: 12px 16px;
+        gap: 10px;
+    }
+
+    .navbar-link-container img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .quick-action-headline {
+        display: block;
+
+    }
+
+    .quick-action-btns {
+        padding: 12px;
+    }
+
+    /* Dashboard */
+    .app-dashboard {
+        display: grid;
+        grid-template-areas:
+            "NC NC NC NC HT HT HT HT HT HT HT HT"
+            "MI MI MI MI HT HT HT HT HT HT HT HT"
+            "BUD BUD BUD BUD EXP PM PM PM PM PM PM PM"
+            "BUD BUD BUD BUD ACS PM PM PM PM PM PM PM"
+        ;
+        gap: 20px;
+    }
+}
+
+/* Animations */
+
+@keyframes Progressbar-50 {
+    0% {
+
+        width: 0%;
+    }
+
+    100% {
+        width: 50%;
+    }
+}
+
+@keyframes Progressbar-82 {
+    0% {
+
+        width: 0%;
+    }
+
+    100% {
+        width: 82.5%;
+    }
+}
+
+@keyframes Progressbar-100 {
+    0% {
+
+        width: 0%;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+@keyframes Progressbar-20 {
+    0% {
+
+        width: 0%;
+    }
+
+    100% {
+        width: 80%;
+    }
+}
+
+@keyframes Progressbar-14 {
+    0% {
+
+        width: 0%;
+    }
+
+    100% {
+        width: 86%;
+    }
+}
