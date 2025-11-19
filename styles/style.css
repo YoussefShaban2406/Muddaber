@@ -956,8 +956,14 @@
 .card-inner {
     width: 100%;
     transform-style: preserve-3d;
-    transition: transform .7s cubic-bezier(.2, .9, .3, 1);
     position: relative;
+}
+
+.creditcard-front{
+    transition: all 0.7s;
+}
+.creditcard-back{
+    transition: all 0.7s;
 }
 
 .card-inner:hover .creditcard-front {
@@ -967,6 +973,7 @@
 .card-inner:hover .creditcard-back {
     transform: rotateY(0deg);
 }
+
 
 /* Credit Card */
 .creditcard-front {
